@@ -1,0 +1,6 @@
+{
+  "name": "NearMart",
+  "description": "Premium Hyperlocal Marketplace",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
